@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785345293727,
+      "tag": "0000_shiny_satana",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785351345186,
+      "tag": "0001_bumpy_gorgon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1785355250330,
+      "tag": "0002_stiff_deadpool",
+      "breakpoints": true
+    }
+  ]
+}

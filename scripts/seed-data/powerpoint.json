@@ -1,0 +1,845 @@
+{
+	"titre": "Microsoft PowerPoint",
+	"slug": "powerpoint",
+	"dureeMinutes": 30,
+	"consignes": "Pour chaque question, une seule réponse est correcte.\nEntourez ou cochez la lettre de la bonne réponse.\nAucune documentation ni aide de PowerPoint n'est autorisée.\nGérez bien votre temps : 30 minutes pour l'ensemble du QCM. Bon travail !",
+	"questions": [
+		{
+			"ordre": 1,
+			"section": "A. Vocabulaire PowerPoint",
+			"texte": "Comment appelle-t-on une page de travail qui s'affiche dans un fichier PowerPoint ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Un modèle",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Une diapositive (ou slide)",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Un thème",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Un arrière-plan",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 2,
+			"section": "A. Vocabulaire PowerPoint",
+			"texte": "Le fond d'une diapositive, indépendant du contenu, s'appelle :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "L'arrière-plan",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "L'animation",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "La transition",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Le contenu",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 3,
+			"section": "A. Vocabulaire PowerPoint",
+			"texte": "Un effet visuel intégré à UNE diapositive pour faire apparaître ou disparaître un élément s'appelle :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Une transition",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Une animation",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Un thème",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Un modèle",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 4,
+			"section": "A. Vocabulaire PowerPoint",
+			"texte": "Le passage d'une diapositive à la suivante, avec un effet visuel éventuel, s'appelle :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Une animation",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Un modèle",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Une transition",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "Un contenu",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 5,
+			"section": "A. Vocabulaire PowerPoint",
+			"texte": "Quelle est la différence entre une « présentation » et un « diaporama » ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Il n'y a aucune différence",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "La présentation s'enchaîne au rythme du présentateur (manuel), le diaporama peut s'enchaîner automatiquement",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Le diaporama ne contient pas d'images",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "La présentation ne peut pas être imprimée",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 6,
+			"section": "B. Démarrer et découvrir PowerPoint",
+			"texte": "À l'ouverture de PowerPoint, l'écran d'accueil propose de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Imprimer directement un document",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Choisir un thème ou cliquer sur « Nouvelle présentation »",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Se connecter obligatoirement à Internet",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Créer un tableau Excel",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 7,
+			"section": "B. Démarrer et découvrir PowerPoint",
+			"texte": "Dans une nouvelle présentation, la première diapositive générée automatiquement est généralement appelée :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Diapositive vierge",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Diapositive de titre",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Diapositive de fin",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Diapositive maîtresse",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 8,
+			"section": "B. Démarrer et découvrir PowerPoint",
+			"texte": "Pour rendre une diapositive vierge, il faut cliquer sur :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Transitions",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Disposition",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Animations",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Diaporama",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 9,
+			"section": "B. Démarrer et découvrir PowerPoint",
+			"texte": "Dans la fenêtre PowerPoint, la colonne de gauche affiche :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "La liste des diapositives créées",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Le contenu d'Internet",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Les paramètres d'impression",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "La corbeille",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 10,
+			"section": "B. Démarrer et découvrir PowerPoint",
+			"texte": "Pour changer l'ordre des diapositives, il faut :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Les supprimer et les recréer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Faire glisser la diapositive dans la colonne de gauche vers sa nouvelle position",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Utiliser uniquement le clavier",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Ce n'est pas possible dans PowerPoint",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 11,
+			"section": "C. Les rubans (Accueil, Insertion, Création, Transitions, Animations, Diaporama)",
+			"texte": "Dans l'onglet « Accueil », on trouve notamment les groupes :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Presse-papiers, Diapositives, Police, Paragraphe, Dessin",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Transitions, Animations, Diaporama",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Images, Vidéo, Audio uniquement",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Impression et Export PDF",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 12,
+			"section": "C. Les rubans (Accueil, Insertion, Création, Transitions, Animations, Diaporama)",
+			"texte": "Pour insérer une image, un tableau, une zone de texte ou une vidéo dans une diapositive, on utilise l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Diaporama",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 13,
+			"section": "C. Les rubans (Accueil, Insertion, Création, Transitions, Animations, Diaporama)",
+			"texte": "L'onglet « Création » permet de gérer :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Les thèmes et les variantes",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Uniquement l'impression",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Les animations",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Le son de la présentation",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 14,
+			"section": "C. Les rubans (Accueil, Insertion, Création, Transitions, Animations, Diaporama)",
+			"texte": "Les menus « Transitions », « Animations » et « Diaporama » servent à :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Créer le contenu textuel uniquement",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Mettre en forme le diaporama une fois qu'il est construit",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Installer PowerPoint",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Convertir un fichier Word en PowerPoint",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 15,
+			"section": "C. Les rubans (Accueil, Insertion, Création, Transitions, Animations, Diaporama)",
+			"texte": "Lorsqu'une image est sélectionnée, quel nouvel onglet apparaît ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Outils Image / Format",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Publipostage",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Insertion uniquement",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 16,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "Dans l'onglet Insertion, l'option « Images » permet d'insérer :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Uniquement une vidéo",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Une image présente sur l'ordinateur",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Uniquement un son",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Une transition",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 17,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "Pour redimensionner une image sélectionnée, on utilise :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Les huit poignées qui l'entourent",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Uniquement le clavier",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Le menu Transitions",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Le menu Diaporama",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 18,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "« Rogner » une image sert à :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Changer sa couleur",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Raccourcir un ou plusieurs côtés pour supprimer une partie non désirée",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "L'animer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "L'enregistrer en PDF",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 19,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "Pour insérer une zone de texte, on clique sur « Zone de texte » dans le groupe Texte de l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Diaporama",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 20,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "La police, la taille et la couleur du texte d'une zone de texte se règlent dans l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil, groupe Police",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Transitions",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Diaporama",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 21,
+			"section": "D. Images, formes, zones de texte et WordArt",
+			"texte": "WordArt permet de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Compter les mots d'une diapositive",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Faire ressortir du texte à l'aide d'effets spéciaux",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Insérer un tableau",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Créer une transition",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 22,
+			"section": "E. Animations et transitions",
+			"texte": "Une animation concerne :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Toutes les diapositives en même temps obligatoirement",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Une diapositive et un seul de ses éléments",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Uniquement le passage d'une diapo à l'autre",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Uniquement les vidéos",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 23,
+			"section": "E. Animations et transitions",
+			"texte": "Pour gérer et réordonner les animations d'une diapositive, on ouvre :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Le volet Animation",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Le volet Sélection",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Le mode Lecture",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Le mode Plan",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 24,
+			"section": "E. Animations et transitions",
+			"texte": "Pour qu'une animation démarre automatiquement juste après la précédente, on choisit, dans « Démarrer » :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Au clic",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Avec la précédente",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Après la précédente",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "Jamais",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 25,
+			"section": "E. Animations et transitions",
+			"texte": "Pour qu'un seul clic déclenche plusieurs animations en même temps, on choisit :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Au clic",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Avec la précédente",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Après la précédente",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Aucune de ces options",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 26,
+			"section": "E. Animations et transitions",
+			"texte": "Le paramètre « Délai » d'une animation permet de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Changer la couleur de l'objet",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Définir une pause avant que l'effet ne débute",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Supprimer l'animation",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Dupliquer la diapositive",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 27,
+			"section": "F. Audio, vidéo et enregistrement",
+			"texte": "Pour insérer un fichier audio stocké sur l'ordinateur, on utilise l'onglet Insertion puis :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Audio > Audio sur mon PC",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Vidéo en ligne",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Formes",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Album photo",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 28,
+			"section": "F. Audio, vidéo et enregistrement",
+			"texte": "Pour qu'une musique se lance dès le début et continue sur toutes les diapositives, on active dans l'onglet Lecture :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Découper l'audio",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Exécuter en arrière-plan",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Rogner",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Options d'effet",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 29,
+			"section": "F. Audio, vidéo et enregistrement",
+			"texte": "« Découper l'audio » (ou la vidéo) sert à :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Supprimer les parties non désirées au début ou à la fin",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Changer la couleur du son",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Créer une nouvelle diapositive",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Ajouter une transition",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 30,
+			"section": "F. Audio, vidéo et enregistrement",
+			"texte": "Pour insérer une vidéo stockée sur son ordinateur, on utilise l'onglet Insertion puis :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Vidéo > Vidéo sur mon PC",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Formes",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Album photo",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "SmartArt",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 31,
+			"section": "F. Audio, vidéo et enregistrement",
+			"texte": "Pour enregistrer un fichier destiné à être modifié plus tard dans PowerPoint (le projet), on choisit le format :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Diaporama PowerPoint (.ppsx)",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Présentation PowerPoint (.pptx)",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "PDF (.pdf)",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Document XPS (.xps)",
+					"estCorrect": false
+				}
+			]
+		}
+	]
+}
