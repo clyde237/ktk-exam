@@ -34,8 +34,28 @@ Le schéma vit dans [src/lib/server/db/schema.ts](./src/lib/server/db/schema.ts)
 ```sh
 npm run db:generate   # génère les migrations depuis le schéma
 npm run db:migrate    # applique les migrations
+npm run db:seed       # importe les QCM
 npm run db:studio     # explorateur web Drizzle
 ```
+
+### Les QCM
+
+`scripts/seed-data/*.json` contient les épreuves, converties depuis les `.docx`
+d'origine : **Word 2013** (39 questions, 10 sections, 60 min) et **PowerPoint**
+(31 questions, 6 sections, 30 min), 4 choix et une seule bonne réponse chacune.
+
+Ajouter une épreuve = déposer un JSON de plus dans ce dossier.
+
+`db:seed` **refuse d'écraser une épreuve déjà passée par des étudiants** — la
+suppression cascaderait sur leurs tentatives. Utiliser `npm run db:seed -- --force`
+pour passer outre, en connaissance de cause.
+
+### Notation
+
+`calculerNote()` dans [src/lib/server/notation.ts](./src/lib/server/notation.ts)
+ramène la note sur 20 proportionnellement, arrondie au demi-point : 30/39 → 15,5.
+Les barèmes bruts diffèrent (19,5 et 15,5), un barème brut plafonnerait donc
+PowerPoint à 15,5/20.
 
 ### Passer sur Turso
 

@@ -1,0 +1,1061 @@
+{
+	"titre": "Microsoft Word 2013",
+	"slug": "word-2013",
+	"dureeMinutes": 60,
+	"consignes": "Pour chaque question, une seule réponse est correcte.\nEntourez ou cochez la lettre de la bonne réponse.\nAucune documentation ni aide de Word n'est autorisée.\nRelisez bien chaque question avant de répondre. Bon travail !",
+	"questions": [
+		{
+			"ordre": 1,
+			"section": "A. L'interface et les rubans",
+			"texte": "Quel onglet permet de copier/coller du texte et de changer la police ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Insertion",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Accueil",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Affichage",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 2,
+			"section": "A. L'interface et les rubans",
+			"texte": "Dans quel onglet trouve-t-on l'option « Numéro de page » ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Mise en page",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "Révision",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 3,
+			"section": "A. L'interface et les rubans",
+			"texte": "Quel onglet permet d'ajouter une bordure de page ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Création",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Publipostage",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Affichage",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 4,
+			"section": "A. L'interface et les rubans",
+			"texte": "La fonctionnalité « Rechercher et remplacer » se trouve dans quel onglet ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Insertion",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Mise en page",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 5,
+			"section": "A. L'interface et les rubans",
+			"texte": "Quel onglet permet de vérifier l'orthographe et la grammaire d'un document ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Révision",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Insertion",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Création",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 6,
+			"section": "B. Enregistrer et sélectionner du texte",
+			"texte": "Pour enregistrer un document pour la première fois, on utilise :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Fichier > Fermer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Fichier > Enregistrer sous",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Accueil > Copier",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Insertion > Objet",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 7,
+			"section": "B. Enregistrer et sélectionner du texte",
+			"texte": "Pour sélectionner TOUT le texte d'un document avec la souris, il faut faire :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Un clic dans la marge gauche",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Deux clics dans la marge gauche",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Trois clics dans la marge gauche",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "Glisser la souris sur chaque ligne",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 8,
+			"section": "B. Enregistrer et sélectionner du texte",
+			"texte": "Pour sélectionner un seul mot, on peut :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Cliquer une fois dessus",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Double-cliquer dessus",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Cliquer dans la marge gauche",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Appuyer sur Ctrl + P",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 9,
+			"section": "B. Enregistrer et sélectionner du texte",
+			"texte": "Pour sélectionner plusieurs éléments qui ne se suivent pas (non simultanés), il faut maintenir enfoncée la touche :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "MAJ",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "CTRL",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "ALT",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "TAB",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 10,
+			"section": "C. Police et paragraphes",
+			"texte": "Pour changer la police d'un texte, il faut d'abord :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "L'imprimer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Le sélectionner",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "L'enregistrer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Le supprimer",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 11,
+			"section": "C. Police et paragraphes",
+			"texte": "Quel alignement répartit le texte de la marge gauche à la marge droite ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Gauche",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Centré",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Droit",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Justifié",
+					"estCorrect": true
+				}
+			]
+		},
+		{
+			"ordre": 12,
+			"section": "C. Police et paragraphes",
+			"texte": "Un retrait de première ligne POSITIF déplace :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Tout le paragraphe",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Seulement la première ligne",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Seulement la dernière ligne",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Rien du tout",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 13,
+			"section": "C. Police et paragraphes",
+			"texte": "Dans la boîte de dialogue « Paragraphe », les champs « Avant » et « Après » servent à régler :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "L'espace entre les caractères",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "L'espace entre les paragraphes",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "L'espace entre les pages",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "La taille de la police",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 14,
+			"section": "C. Police et paragraphes",
+			"texte": "Pour ouvrir rapidement la boîte de dialogue « Police » avec toutes les options, on peut utiliser :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Le menu contextuel (clic droit)",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Uniquement le clavier",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Le ruban Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Il n'existe aucun moyen rapide",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 15,
+			"section": "D. Mise en page",
+			"texte": "Dans quel onglet règle-t-on les marges et l'orientation de la page ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Mise en page",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Références",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 16,
+			"section": "D. Mise en page",
+			"texte": "Une page en orientation « Paysage » est :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Plus haute que large",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Plus large que haute",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Toujours carrée",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Identique au Portrait",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 17,
+			"section": "D. Mise en page",
+			"texte": "Combien de types d'alignement de paragraphe existe-t-il dans Word ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "2",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "3",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "4",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "5",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 18,
+			"section": "E. Puces et bordures",
+			"texte": "Pour insérer des puces devant une liste, il faut d'abord :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Ouvrir Excel",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Sélectionner le texte",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Créer un tableau",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Imprimer le document",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 19,
+			"section": "E. Puces et bordures",
+			"texte": "La bordure de page s'applique :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Uniquement au texte sélectionné",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Sur tout le document",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Uniquement à la première page",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Uniquement aux images",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 20,
+			"section": "E. Puces et bordures",
+			"texte": "Pour mettre une bordure uniquement autour du texte sélectionné (et non du paragraphe entier), il faut choisir, dans « Appliquer à » :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Paragraphe",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Texte",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Page",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Document",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 21,
+			"section": "F. Rechercher/remplacer et sauts de page",
+			"texte": "La fonction « Rechercher/remplacer » permet de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Compter les mots",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Chercher un mot et le remplacer par un autre",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Créer une table des matières",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Insérer une image",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 22,
+			"section": "F. Rechercher/remplacer et sauts de page",
+			"texte": "Quel raccourci clavier insère un saut de page simple ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Ctrl + Entrée",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Alt + P",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Maj + Entrée",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Ctrl + S",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 23,
+			"section": "F. Rechercher/remplacer et sauts de page",
+			"texte": "Un saut de section « Page suivante » permet notamment de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Compter les mots automatiquement",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Avoir des bordures ou en-têtes différents entre deux parties du document",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Insérer un tableau Excel",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Créer une puce personnalisée",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 24,
+			"section": "G. Comptage des mots, insertion et tableaux",
+			"texte": "Où peut-on voir en permanence le nombre de mots d'un document ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Dans le ruban Insertion",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Dans la barre d'état, en bas de l'écran",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Dans le ruban Révision uniquement",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Nulle part, il faut le calculer soi-même",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 25,
+			"section": "G. Comptage des mots, insertion et tableaux",
+			"texte": "Pour insérer un symbole spécial (ex. ©, €, ±), on utilise l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Affichage",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 26,
+			"section": "G. Comptage des mots, insertion et tableaux",
+			"texte": "Pour insérer un tableau en choisissant le nombre de lignes et de colonnes, on passe par l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Mise en page",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Création",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 27,
+			"section": "G. Comptage des mots, insertion et tableaux",
+			"texte": "Lorsqu'un tableau est sélectionné, quels nouveaux onglets apparaissent ?",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Révision et Affichage",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Outils de tableau : Création et Disposition",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Publipostage et Références",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Aucun nouvel onglet n'apparaît",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 28,
+			"section": "G. Comptage des mots, insertion et tableaux",
+			"texte": "Pour fusionner deux cellules d'un tableau en une seule, on utilise l'option :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Fractionner",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Fusionner",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Supprimer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Trier",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 29,
+			"section": "H. Impression, export PDF et mot de passe",
+			"texte": "Pour imprimer uniquement les pages 2 à 5 d'un document, on écrit dans le champ « Pages » :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "2,5",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "2-5",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "2/5",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "2+5",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 30,
+			"section": "H. Impression, export PDF et mot de passe",
+			"texte": "Pour transformer un document Word en PDF, on peut :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Utiliser Fichier > Imprimer et choisir l'imprimante « Adobe PDF »",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Supprimer l'extension .docx du fichier",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Fermer le document sans l'enregistrer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Utiliser uniquement PowerPoint",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 31,
+			"section": "H. Impression, export PDF et mot de passe",
+			"texte": "Pour protéger un document avec un mot de passe, on passe par :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Révision > Comparer",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Fichier > Informations > Protéger le document",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Affichage > Macros",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Publipostage > Fusion",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 32,
+			"section": "I. Pagination, en-têtes/pieds de page et notes",
+			"texte": "La pagination (numéros de page) s'insère depuis l'onglet Insertion, dans le groupe :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Texte",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "En-tête et pied de page",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Illustrations",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Symboles",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 33,
+			"section": "I. Pagination, en-têtes/pieds de page et notes",
+			"texte": "Pour avoir des en-têtes différents entre deux sections d'un document, il faut désactiver le bouton :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Lié au précédent",
+					"estCorrect": true
+				},
+				{
+					"ordre": 2,
+					"texte": "Numéro de page",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Insérer une image",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Fermer l'en-tête",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 34,
+			"section": "I. Pagination, en-têtes/pieds de page et notes",
+			"texte": "Une note de bas de page apparaît :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "En fin de document",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "En haut de la page suivante",
+					"estCorrect": false
+				},
+				{
+					"ordre": 3,
+					"texte": "Au bas de la page",
+					"estCorrect": true
+				},
+				{
+					"ordre": 4,
+					"texte": "Dans l'en-tête",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 35,
+			"section": "J. Table des matières, modèles, page de garde, image et SmartArt",
+			"texte": "Pour qu'un titre apparaisse automatiquement dans une table des matières, il doit avoir :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Une couleur rouge",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Un style de type Titre (Titre 1, Titre 2...)",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Une taille de police 8",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Un alignement centré",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 36,
+			"section": "J. Table des matières, modèles, page de garde, image et SmartArt",
+			"texte": "Après avoir modifié le document, pour actualiser la table des matières, on clique dedans puis on choisit :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Actualiser tout",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Mettre à jour la table",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Réinitialiser",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Aucune action n'est nécessaire, elle se met à jour seule",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 37,
+			"section": "J. Table des matières, modèles, page de garde, image et SmartArt",
+			"texte": "Une page de garde (page de couverture) s'insère depuis l'onglet :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Accueil",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Insertion",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Révision",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Mise en page",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 38,
+			"section": "J. Table des matières, modèles, page de garde, image et SmartArt",
+			"texte": "Pour insérer une image depuis un dossier de l'ordinateur, on utilise l'onglet Insertion puis :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "SmartArt",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Images",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Tableau",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Symbole",
+					"estCorrect": false
+				}
+			]
+		},
+		{
+			"ordre": 39,
+			"section": "J. Table des matières, modèles, page de garde, image et SmartArt",
+			"texte": "Un SmartArt permet surtout de :",
+			"choix": [
+				{
+					"ordre": 1,
+					"texte": "Corriger l'orthographe",
+					"estCorrect": false
+				},
+				{
+					"ordre": 2,
+					"texte": "Créer des schémas et organigrammes visuels",
+					"estCorrect": true
+				},
+				{
+					"ordre": 3,
+					"texte": "Compter les mots",
+					"estCorrect": false
+				},
+				{
+					"ordre": 4,
+					"texte": "Protéger un document par mot de passe",
+					"estCorrect": false
+				}
+			]
+		}
+	]
+}
