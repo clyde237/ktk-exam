@@ -1,9 +1,9 @@
 import { redirect } from '@sveltejs/kit';
-import { COOKIE_ADMIN, identifiantsParDefaut, sessionValide } from '$lib/server/admin';
+import { COOKIE_ADMIN, configurationParDefaut, sessionValide } from '$lib/server/admin';
 import type { LayoutServerLoad } from './$types';
 
 export const load: LayoutServerLoad = async ({ cookies, url }) => {
-	const connecte = sessionValide(cookies.get(COOKIE_ADMIN));
+	const connecte = await sessionValide(cookies.get(COOKIE_ADMIN));
 
 	// La page de connexion est le seul point d'entrée ouvert.
 	if (!connecte && url.pathname !== '/admin/connexion') {
@@ -14,5 +14,5 @@ export const load: LayoutServerLoad = async ({ cookies, url }) => {
 		redirect(303, '/admin');
 	}
 
-	return { connecte, identifiantsParDefaut };
+	return { connecte, configurationParDefaut: connecte ? await configurationParDefaut() : false };
 };

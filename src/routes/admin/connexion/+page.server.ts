@@ -9,13 +9,13 @@ export const actions: Actions = {
 		const utilisateur = String(data.get('utilisateur') ?? '');
 		const motDePasse = String(data.get('motDePasse') ?? '');
 
-		if (!identifiantsValides(utilisateur, motDePasse)) {
+		if (!(await identifiantsValides(utilisateur, motDePasse))) {
 			// Message volontairement identique pour les deux champs : ne pas
 			// indiquer lequel est faux.
 			return fail(401, { message: 'Identifiants incorrects.' });
 		}
 
-		cookies.set(COOKIE_ADMIN, jetonSession(), {
+		cookies.set(COOKIE_ADMIN, await jetonSession(), {
 			path: '/',
 			httpOnly: true,
 			sameSite: 'strict',

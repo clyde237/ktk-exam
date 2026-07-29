@@ -52,14 +52,23 @@ pour passer outre, en connaissance de cause.
 
 ### Espace administrateur
 
-`/admin` donne accès aux résultats : notes de chaque étudiant, moyennes par
-épreuve, et taux de réussite question par question avec la répartition des
-choix.
+`/admin` donne accès aux résultats :
 
-Par défaut les identifiants sont `admin` / `admin`, et un bandeau le rappelle
-dans l'interface. **À changer impérativement avant de déployer** via
-`ADMIN_UTILISATEUR`, `ADMIN_MOT_DE_PASSE` et `ADMIN_SECRET` : la page expose les
-noms et les notes des étudiants.
+- notes de chaque étudiant, moyennes, min et max par épreuve ;
+- **copie complète d'un apprenant** (clic sur son nom) : chaque question avec
+  la réponse cochée et la bonne réponse, filtrable sur les non acquis ;
+- taux de réussite question par question, avec la répartition des choix pour
+  repérer les distracteurs qui piègent.
+
+Identifiants par défaut `admin` / `admin`. Le mot de passe se change depuis
+**Mon compte** ; il est alors stocké haché (scrypt) en base et prend le pas sur
+`ADMIN_MOT_DE_PASSE`. Changer le mot de passe déconnecte toutes les autres
+sessions.
+
+**Avant de déployer**, définir `ADMIN_SECRET` (et éventuellement
+`ADMIN_UTILISATEUR`, qui n'est pas modifiable depuis l'interface) : la page
+expose les noms et les notes des étudiants. Un bandeau le rappelle tant que la
+configuration reste celle par défaut.
 
 ### Notation
 

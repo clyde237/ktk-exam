@@ -107,7 +107,14 @@
 				<tbody class="divide-y divide-neutral-100">
 					{#each data.copies as copie (copie.id)}
 						<tr class="hover:bg-neutral-50">
-							<td class="px-4 py-3 font-medium whitespace-nowrap">{copie.nomEtudiant}</td>
+							<td class="px-4 py-3 font-medium whitespace-nowrap">
+								<a
+									href="/admin/tentative/{copie.id}"
+									class="underline decoration-neutral-300 underline-offset-2 hover:decoration-kt-magenta"
+								>
+									{copie.nomEtudiant}
+								</a>
+							</td>
 							<td class="px-4 py-3 whitespace-nowrap text-neutral-600">{copie.epreuve}</td>
 							<td class="px-4 py-3 font-titre font-bold whitespace-nowrap">
 								{note(copie.note)}<span class="text-xs font-medium text-neutral-400">/20</span>

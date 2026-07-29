@@ -1,6 +1,19 @@
 import { relations, sql } from 'drizzle-orm';
 import { index, integer, real, sqliteTable, text, unique } from 'drizzle-orm/sqlite-core';
 
+/**
+ * Réglages modifiables depuis l'application, là où une variable
+ * d'environnement ne peut pas l'être : mot de passe administrateur, sel de
+ * session.
+ */
+export const parametres = sqliteTable('parametres', {
+	cle: text('cle').primaryKey(),
+	valeur: text('valeur').notNull(),
+	misAJourLe: integer('mis_a_jour_le', { mode: 'timestamp' })
+		.notNull()
+		.default(sql`(unixepoch())`)
+});
+
 /** Une épreuve : Word, PowerPoint, … */
 export const evaluations = sqliteTable('evaluations', {
 	id: integer('id').primaryKey({ autoIncrement: true }),
