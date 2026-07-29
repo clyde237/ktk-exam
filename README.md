@@ -50,6 +50,17 @@ Ajouter une épreuve = déposer un JSON de plus dans ce dossier.
 suppression cascaderait sur leurs tentatives. Utiliser `npm run db:seed -- --force`
 pour passer outre, en connaissance de cause.
 
+### Espace administrateur
+
+`/admin` donne accès aux résultats : notes de chaque étudiant, moyennes par
+épreuve, et taux de réussite question par question avec la répartition des
+choix.
+
+Par défaut les identifiants sont `admin` / `admin`, et un bandeau le rappelle
+dans l'interface. **À changer impérativement avant de déployer** via
+`ADMIN_UTILISATEUR`, `ADMIN_MOT_DE_PASSE` et `ADMIN_SECRET` : la page expose les
+noms et les notes des étudiants.
+
 ### Notation
 
 `calculerNote()` dans [src/lib/server/notation.ts](./src/lib/server/notation.ts)
