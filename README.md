@@ -39,14 +39,27 @@ npm run db:studio     # explorateur web Drizzle
 
 ### Passer sur Turso
 
+Nécessaire uniquement pour déployer : le système de fichiers de Vercel est en
+lecture seule, un fichier SQLite n'y survit pas.
+
+**Depuis le dashboard** (recommandé, aucune installation) : créer la base sur
+[turso.tech/app](https://turso.tech/app), puis relever l'URL de connexion et
+générer un token.
+
+**Depuis le CLI**, si vous l'avez déjà :
+
 ```sh
 turso db create kore-teck-exam
 turso db show kore-teck-exam --url      # → TURSO_DATABASE_URL
 turso db tokens create kore-teck-exam   # → TURSO_AUTH_TOKEN
 ```
 
-Reporter ces deux valeurs dans `.env` (local) et dans les variables
-d'environnement du projet Vercel (production).
+> Le CLI Turso n'a **pas de build Windows natif** : il passe par WSL, Homebrew
+> ou `go install`. Le dashboard évite cette contrainte.
+
+Reporter les deux valeurs dans `.env` (local) et dans les variables
+d'environnement du projet Vercel (production), puis rejouer `npm run db:migrate`
+pour créer les tables sur la base distante.
 
 ## Déploiement (Vercel via GitHub)
 
