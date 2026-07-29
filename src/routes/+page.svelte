@@ -1,6 +1,7 @@
 <script lang="ts">
 	import logo from '$lib/assets/logo-kore-teck.png';
 	import CarteEvaluation from '$lib/components/CarteEvaluation.svelte';
+	import ModalModalites from '$lib/components/ModalModalites.svelte';
 	import { lireTentatives } from '$lib/tentatives-locales';
 	import type { PageData } from './$types';
 
@@ -16,6 +17,8 @@
 				.map((t) => t.slug)
 		);
 	});
+
+	let selection = $state<PageData['evaluations'][number] | null>(null);
 </script>
 
 <svelte:head>
@@ -60,6 +63,7 @@
 							dureeMinutes={evaluation.dureeMinutes}
 							nbQuestions={evaluation.nbQuestions}
 							terminee={terminees.has(evaluation.slug)}
+							onSelectionner={() => (selection = evaluation)}
 						/>
 					</li>
 				{/each}
@@ -67,3 +71,14 @@
 		{/if}
 	</main>
 </div>
+
+{#if selection}
+	<ModalModalites
+		slug={selection.slug}
+		titre={selection.titre}
+		consignes={selection.consignes}
+		dureeMinutes={selection.dureeMinutes}
+		nbQuestions={selection.nbQuestions}
+		onFermer={() => (selection = null)}
+	/>
+{/if}

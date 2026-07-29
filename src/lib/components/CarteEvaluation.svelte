@@ -1,6 +1,4 @@
 <script lang="ts">
-	import MarqueKt from './MarqueKt.svelte';
-
 	type Props = {
 		titre: string;
 		description: string | null;
@@ -30,7 +28,6 @@
 
 {#snippet contenu()}
 	<div class="flex items-start gap-4">
-		<MarqueKt class="size-11 shrink-0 {terminee ? 'opacity-40' : ''}" degrade={!terminee} />
 		<div class="min-w-0 flex-1">
 			<h3
 				class="font-titre text-lg font-bold uppercase {terminee

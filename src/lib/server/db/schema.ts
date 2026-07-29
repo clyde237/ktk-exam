@@ -57,7 +57,11 @@ export const tentatives = sqliteTable(
 		// Permet de retrouver la tentative en cours après un rechargement de page
 		// (stocké en localStorage côté client).
 		token: text('token').notNull().unique(),
+		/** Tel que saisi, pour l'affichage et les exports. */
 		nomEtudiant: text('nom_etudiant').notNull(),
+		/** Minuscules, sans accents, espaces normalisés : porte la contrainte
+		 * d'unicité pour que « Jean Dupont » et « jean  dupont » se heurtent. */
+		nomNormalise: text('nom_normalise').notNull(),
 		demarreLe: integer('demarre_le', { mode: 'timestamp' })
 			.notNull()
 			.default(sql`(unixepoch())`),
@@ -72,7 +76,7 @@ export const tentatives = sqliteTable(
 	},
 	(t) => [
 		// Anti double-passage (voir §4 du plan).
-		unique('tentatives_evaluation_etudiant').on(t.evaluationId, t.nomEtudiant),
+		unique('tentatives_evaluation_etudiant').on(t.evaluationId, t.nomNormalise),
 		index('tentatives_evaluation_idx').on(t.evaluationId)
 	]
 );
