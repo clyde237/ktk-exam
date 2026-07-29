@@ -35,8 +35,9 @@
 	<path d="M50 17 L38 26" />
 	<path d="M15 43 L25 33" />
 
-	<!-- Nœuds -->
+	<!-- Nœuds : anneau central au cœur plein, comme sur le logo -->
 	<circle cx="32" cy="28" r="7.5" />
+	<circle cx="32" cy="28" r="4.1" fill={degrade ? `url(#${id})` : 'currentColor'} stroke="none" />
 	<circle cx="14" cy="12" r="3.4" />
 	<circle cx="52" cy="14" r="3.4" />
 	<circle cx="13" cy="45" r="3.4" />

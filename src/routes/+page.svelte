@@ -1,6 +1,6 @@
 <script lang="ts">
+	import logo from '$lib/assets/logo-kore-teck.png';
 	import CarteEvaluation from '$lib/components/CarteEvaluation.svelte';
-	import MarqueKt from '$lib/components/MarqueKt.svelte';
 	import { lireTentatives } from '$lib/tentatives-locales';
 	import type { PageData } from './$types';
 
@@ -25,14 +25,15 @@
 
 <div class="min-h-screen bg-white">
 	<header class="border-b border-neutral-200">
-		<div class="mx-auto flex max-w-5xl items-center gap-3 px-6 py-5">
-			<MarqueKt class="size-9" />
-			<div class="leading-none">
-				<p class="font-titre text-lg font-bold tracking-wide uppercase">Kore Teck</p>
-				<p class="texte-degrade-kt font-titre text-sm font-bold tracking-[0.3em] uppercase">
-					Academy
-				</p>
-			</div>
+		<div class="mx-auto flex max-w-5xl items-center px-6 py-5">
+			<img
+				src={logo}
+				alt="Kore-Teck Academy"
+				width="480"
+				height="147"
+				class="h-11 w-auto"
+				fetchpriority="high"
+			/>
 		</div>
 	</header>
 
