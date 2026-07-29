@@ -48,12 +48,25 @@ turso db tokens create kore-teck-exam   # → TURSO_AUTH_TOKEN
 Reporter ces deux valeurs dans `.env` (local) et dans les variables
 d'environnement du projet Vercel (production).
 
-## Déploiement
+## Déploiement (Vercel via GitHub)
 
-```sh
-npm run build   # vérifie le build de production
-vercel deploy   # ou via l'intégration Git de Vercel
-```
+1. Créer un dépôt **vide** sur GitHub (sans README ni .gitignore).
+2. Le rattacher et pousser :
 
-`TURSO_DATABASE_URL` et `TURSO_AUTH_TOKEN` doivent être définis côté Vercel,
-sinon le démarrage échoue volontairement (fail-fast).
+   ```sh
+   git remote add origin https://github.com/<compte>/<depot>.git
+   git push -u origin main
+   ```
+
+3. Sur [vercel.com/new](https://vercel.com/new), importer le dépôt. Le framework
+   SvelteKit est détecté automatiquement, aucune commande à configurer.
+4. Dans _Settings → Environment Variables_, définir `TURSO_DATABASE_URL` et
+   `TURSO_AUTH_TOKEN` (voir « Passer sur Turso » ci-dessus). Sans elles le
+   démarrage échoue volontairement (fail-fast).
+5. Vérifier `https://<projet>.vercel.app/api/health` → `{"status":"ok","db":"up"}`.
+
+Chaque `git push` sur `main` redéploie ensuite automatiquement.
+
+> **Note Windows** : `npm run build` en local échoue sur une erreur `EPERM: symlink`
+> tant que le _mode Développeur_ de Windows n'est pas activé (Paramètres →
+> Système → Pour les développeurs). Cela n'affecte pas Vercel, qui builde sous Linux.
